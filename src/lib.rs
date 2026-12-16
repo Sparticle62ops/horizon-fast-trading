@@ -277,3 +277,9 @@ mod tests {
         assert_eq!((w, h), (18.0, 20.0));
     }
 }
+
+#[derive(Default)]
+struct Mod;
+
+#[mod_api::horizon_mod]
+impl mod_api::Hooks for Mod {}
