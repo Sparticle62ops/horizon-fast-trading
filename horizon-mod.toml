@@ -15,7 +15,7 @@ mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [[native.mixin]]
 id = "command"
-target = "horizon_client::game::native_hooks::base::Game<'_>::native_command"
+target = "horizon_client::game::native_hooks::base::Game::native_command"
 kind = "HEAD"
 helper = "src/mixins/command.rs"
 bindings = [
@@ -26,7 +26,7 @@ bindings = [
 
 [[native.mixin]]
 id = "frame"
-target = "horizon_client::game::native_hooks::render_frame_pre::Game<'_>::native_render_frame_pre"
+target = "horizon_client::game::native_hooks::render_frame_pre::Game::native_render_frame_pre"
 kind = "HEAD"
 helper = "src/mixins/frame.rs"
 bindings = [
@@ -36,7 +36,7 @@ bindings = [
 
 [[native.mixin]]
 id = "draw"
-target = "horizon_client::game::native_hooks::base::Game<'_>::native_screen_render_post"
+target = "horizon_client::game::native_hooks::base::Game::native_screen_render_post"
 kind = "HEAD"
 helper = "src/mixins/draw.rs"
 bindings = [
@@ -47,7 +47,7 @@ bindings = [
 
 [[native.mixin]]
 id = "click"
-target = "horizon_client::game::native_hooks::base::Game<'_>::native_screen_mouse_button_pressed_pre"
+target = "horizon_client::game::native_hooks::base::Game::native_screen_mouse_button_pressed_pre"
 kind = "HEAD"
 helper = "src/mixins/click.rs"
 bindings = [
@@ -60,7 +60,7 @@ bindings = [
 
 [[native.mixin]]
 id = "keys"
-target = "horizon_client::game::native_hooks::input_key::Game<'_>::native_input_key"
+target = "horizon_client::game::native_hooks::input_key::Game::native_input_key"
 kind = "HEAD"
 helper = "src/mixins/keys.rs"
 bindings = [
