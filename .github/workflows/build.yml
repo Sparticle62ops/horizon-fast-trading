@@ -40,8 +40,8 @@ jobs:
       - name: Check against the pinned SDK
         run: cargo horizon-mod check
 
-      - name: Package the .hmod
-        run: cargo horizon-mod build
+      - name: Package the .hmod (native mixin mod)
+        run: python3 tools/pack_mixin.py
 
       - name: Publish to the release
         env:

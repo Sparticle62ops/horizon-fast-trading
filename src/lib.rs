@@ -281,5 +281,5 @@ mod tests {
 #[derive(Default)]
 struct Mod;
 
-#[mod_api::horizon_mod]
-impl mod_api::Hooks for Mod {}
+#[horizon_mod_api::horizon_mod]
+impl horizon_mod_api::Hooks for Mod {}
