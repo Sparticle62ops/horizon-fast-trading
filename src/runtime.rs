@@ -450,7 +450,7 @@ fn button_color(state: TradeState, primed: bool, hovered: bool, running: bool) -
 }
 
 /// `SpeedTradeButton.extractContents`: draw the button on the merchant panel.
-pub fn draw(game: &crate::game::Game<'_>, batch: &mut HudBatch, screen: &crate::horizon_mod_api::ScreenView<'_>) {
+pub fn draw(game: &crate::game::Game<'_>, batch: &mut HudBatch, screen: &crate::mod_api::ScreenView<'_>) {
     if screen.menu != Some("minecraft:merchant") || !game.native_on(ID) {
         return;
     }
@@ -482,7 +482,7 @@ pub fn draw(game: &crate::game::Game<'_>, batch: &mut HudBatch, screen: &crate::
 /// repeat, and the press goes no further.
 pub fn click(
     game: &crate::game::Game<'_>,
-    screen: &crate::horizon_mod_api::ScreenView<'_>,
+    screen: &crate::mod_api::ScreenView<'_>,
     button: i32,
     canceled: &mut bool,
 ) {
@@ -500,11 +500,11 @@ pub fn click(
 /// The window key hook: track the override key (`key.fasttrading.overrideBlock`,
 /// Left Alt in the original's keymap). The client names physical keys
 /// `key.keyboard.*`, so both alt keys match by name.
-pub fn key(key_name: &str, action: crate::horizon_mod_api::KeyAction) {
+pub fn key(key_name: &str, action: crate::mod_api::KeyAction) {
     if !key_name.contains("alt") {
         return;
     }
-    RUNNER.lock().unwrap().alt_down = !matches!(action, crate::horizon_mod_api::KeyAction::Release);
+    RUNNER.lock().unwrap().alt_down = !matches!(action, crate::mod_api::KeyAction::Release);
 }
 
 /// One `/fasttrading` change.
