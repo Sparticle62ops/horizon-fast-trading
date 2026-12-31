@@ -13,6 +13,5 @@ description = "Repeat the selected villager trade fast on Horizon: a Rust port o
 path = "src/lib.rs"
 
 [dependencies]
-horizon-mod-api = { package = "horizon-mod-api", path = ".horizon/sdk/api/crates/horizon-mod-api" }
 mod_api = { package = "horizon-mod-api", path = ".horizon/sdk/api/crates/horizon-mod-api" }
 
